@@ -69,7 +69,7 @@ async def diarize_audio(
         raise HTTPException(status_code=400, detail="No file provided")
     
     try:
-        # Save uploaded file
+        # Save the uploaded file
         with tempfile.NamedTemporaryFile(delete=False, suffix=".wav") as tmp_file:
             content = await file.read()
             tmp_file.write(content)
